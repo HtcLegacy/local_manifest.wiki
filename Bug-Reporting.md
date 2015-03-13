@@ -46,7 +46,7 @@ _Additionally to report battery problems_
   and Android log (Logcat) [SysLog app](https://play.google.com/store/apps/details?id=com.tortel.syslog)
 * Battery usage: BetterBatteryStats: Menu > Dump to File
 * Paste the logs on [[pastebin|http://pastebin.com/]] or a similar service, like [[gist|https://gist.github.com/]]. If the logs are provided as a zip file or can't be viewed live on the internet, the bug report will be closed as invalid.
-* Create/update an issue on the [[bug tracker|https://github.com/LegacyXperia/local_manifests/issues?state=open]] and provide the link to the pasted log
+* Create/update an issue on the [[bug tracker|https://github.com/HTCLegacy/local_manifests/issues?state=open]] and provide the link to the pasted log
 
 
 
