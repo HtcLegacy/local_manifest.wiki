@@ -31,8 +31,7 @@ Any issue that does not include the above info will be set to invalid and **clos
 #### Requirements:
 * PC with adb installed or
 * Market apps that collect the logs (see below) or
-* Terminal emulator app or
-* Legacy Xperia Center App
+* Terminal emulator app
 
 _Additionally to report battery problems_
 * Install BetterBatteryStats (BBS) from [here](http://forum.xda-developers.com/showthread.php?t=1179809)
